@@ -458,3 +458,26 @@
   \end{minipage}%
 }
 
+% Define the 'awards' environment
+\newenvironment{awards}{%
+  \begin{longtable}{l}
+}{%
+  \end{longtable}
+}
+
+% Define the 'award' entry in the 'awards' environment
+% Usage:
+% \award
+%   {<Award name>}
+%   {<dates>}
+%   {<Award description>}
+%   {<Award motivation>}
+\newcommand\award[4]{
+  \begin{minipage}[t]{\dimexpr(\linewidth) - 1.5em}
+    \textbf{\textsc{#1}} \hfill \textsc{#2}\smallskip\\
+    #3 \smallskip
+    
+    \textit{"#4"}\\
+  \end{minipage}
+  \\*
+}
