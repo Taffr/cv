@@ -322,6 +322,9 @@
   \begin{tabular}{>{}r>{}p{13cm}} 
 }{%
   \end{tabular}
+  \\
+  \\
+  \small\textsc{\textbf{* Professional Experience}}
 }
 
 % Render a scholarshipentry in the scolarship environment
